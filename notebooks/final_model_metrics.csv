@@ -1,0 +1,8 @@
+Metric,Value
+Accuracy,0.5555555555555556
+Weighted Precision,0.6666666666666666
+Weighted Recall,0.5555555555555556
+Weighted F1-Score,0.537037037037037
+Total Matches,9.0
+Correct Predictions,5.0
+Incorrect Predictions,4.0

@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+groq
+scikit-learn
+langchain-core
+pandas
+numpy
+joblib

@@ -1,0 +1,10 @@
+Date,Team1,Team2,Actual_Winner,Predicted_Winner,Team1_Probability,Team2_Probability,Confidence,Correct,Team1_Normalized,Team2_Normalized
+2026-04-24,Hyderabad Kingsmen,Islamabad United,Islamabad United,Islamabad United,1.5,82.0,82.0,True,1.7964071856287425,98.20359281437125
+2026-04-25,Quetta Gladiators,Karachi Kings,Karachi Kings,Karachi Kings,25.5,51.0,51.0,True,33.33333333333333,66.66666666666666
+2026-04-25,Peshawar Zalmi,Lahore Qalandars,Lahore Qalandars,Peshawar Zalmi,40.5,35.0,40.5,False,53.64238410596026,46.35761589403973
+2026-04-26,Hyderabad Kingsmen,Rawalpindiz,Hyderabad Kingsmen,Rawalpindiz,1.5,57.5,57.5,False,2.5423728813559325,97.45762711864407
+2026-04-26,Multan Sultans,Islamabad United,Islamabad United,Islamabad United,19.0,71.0,71.0,True,21.11111111111111,78.88888888888889
+2026-04-28,Peshawar Zalmi,Islamabad United,Peshawar Zalmi,Islamabad United,24.5,71.5,71.5,False,25.520833333333332,74.47916666666666
+2026-04-29,Multan Sultans,Hyderabad Kingsmen,Hyderabad Kingsmen,Hyderabad Kingsmen,15.0,63.0,63.0,True,19.230769230769234,80.76923076923077
+2026-05-01,Hyderabad Kingsmen,Islamabad United,Hyderabad Kingsmen,Islamabad United,0.0,75.33,75.33,False,0.0,100.0
+2026-05-03,Hyderabad Kingsmen,Peshawar Zalmi,Peshawar Zalmi,Peshawar Zalmi,0.0,54.25,54.25,True,0.0,100.0
