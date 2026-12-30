@@ -6,7 +6,11 @@ import SectionHeading from "../components/SectionHeading";
 export default function PlayersSection({ batting, bowling }) {
   return (
     <section id="players" className="section">
-      <SectionHeading tag="Player statistics" title="Top Performers" />
+      <SectionHeading
+        tag="Player statistics"
+        title="Top Performers"
+        aside={<span className="record-label">Records 2016–2024</span>}
+      />
 
       <div className="two-columns">
         <PlayerTable

@@ -68,6 +68,7 @@ export default function PredictionSection({ teams }) {
   const handleChange = (event) => {
     const { name, value } = event.target;
     setFormError("");
+    setPrediction(null);
 
     setForm((previous) => {
       const updated = { ...previous, [name]: value };
@@ -106,7 +107,7 @@ export default function PredictionSection({ teams }) {
     }
   };
 
-  const field = (name) => ({ name, value: form[name], onChange: handleChange });
+  const field = (name) => ({ name, value: form[name], onChange: handleChange, disabled: predicting });
 
   return (
     <section id="prediction" className="section prediction-section">

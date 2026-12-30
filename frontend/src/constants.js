@@ -4,6 +4,9 @@ export const VENUES = [
   "Gaddafi Stadium, Lahore",
   "Rawalpindi Cricket Stadium",
   "Multan Cricket Stadium",
+  "National Bank Cricket Arena, Karachi",
+  "Sharjah Cricket Stadium",
+  "Sheikh Zayed Stadium, Abu Dhabi",
   "Other"
 ];
 

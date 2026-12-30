@@ -1,9 +1,9 @@
-export default function FormSelect({ label, name, value, onChange, options, placeholder }) {
+export default function FormSelect({ label, name, value, onChange, options, placeholder, disabled }) {
   return (
     <label className="form-field">
       <span>{label}</span>
 
-      <select name={name} value={value} onChange={onChange}>
+      <select name={name} value={value} onChange={onChange} disabled={disabled}>
         {placeholder && <option value="">{placeholder}</option>}
 
         {options.map((option) => {

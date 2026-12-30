@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { MessageCircle, Send, Trophy, Users } from "lucide-react";
 
 import { askAssistant, getErrorMessage } from "../api/client";
@@ -42,6 +42,12 @@ export default function ChatbotSection() {
   const [messages, setMessages] = useState([GREETING]);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
+  const listRef = useRef(null);
+
+  useEffect(() => {
+    const list = listRef.current;
+    list.scrollTo({ top: list.scrollHeight });
+  }, [messages, loading]);
 
   const addMessage = (message) => setMessages((previous) => [...previous, message]);
 
@@ -91,7 +97,7 @@ export default function ChatbotSection() {
           </div>
         </div>
 
-        <div className="chat-messages">
+        <div className="chat-messages" ref={listRef} aria-live="polite">
           {messages.map((message, index) => (
             <ChatMessage key={index} message={message} />
           ))}
@@ -117,6 +123,7 @@ export default function ChatbotSection() {
             onChange={(event) => setInput(event.target.value)}
             placeholder="Ask something about PSL..."
             disabled={loading}
+            maxLength={1000}
             aria-label="Ask CricketIQ AI a question"
           />
 
