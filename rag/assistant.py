@@ -55,6 +55,7 @@ Rules:
 3. If sources disagree, explain the disagreement.
 4. Use simple and clear language.
 5. Mention relevant source filenames.
+6. Reply in plain text without Markdown formatting or tables.
 
 CONTEXT:
 {context}
@@ -71,4 +72,4 @@ def generate_answer(client, question, results):
         temperature=0.2
     )
 
-    return response.choices[0].message.content
+    return response.choices[0].message.content or "Sorry, I could not generate an answer. Please try again."
