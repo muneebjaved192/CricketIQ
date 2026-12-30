@@ -1,0 +1,6 @@
+-r backend/requirements.txt
+httpx==0.29.0
+pytest
+matplotlib
+seaborn
+langchain-text-splitters
