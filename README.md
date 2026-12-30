@@ -75,34 +75,27 @@ The platform helps users explore team statistics, compare player performances, u
 
 ```text
 CricketIQ/
-│
 ├── backend/
-│   ├── main.py
+│   ├── main.py            App setup, CORS and router registration
+│   ├── config.py          Paths and environment settings
+│   ├── schemas.py         Request models
+│   ├── routers/           HTTP endpoints
+│   ├── services/          Data, statistics, prediction and chat logic
 │   └── requirements.txt
-│
-├── frontend/
-│   ├── src/
-│   └── package.json
-│
+├── frontend/src/
+│   ├── api/               Backend calls
+│   ├── hooks/             Dashboard data loading
+│   ├── components/        Reusable UI parts
+│   ├── sections/          Dashboard sections
+│   └── App.jsx
+├── rag/                   Retrieval logic, documents and vector store
+├── tests/                 API tests
 ├── dataset/
-│
 ├── models/
-│   └── random_forest_model.joblib
-│
-├── notebooks/
-│   └── charts/
-│
-├── rag/
-│   ├── documents/
-│   ├── vector_store/
-│   ├── build_knowledge_base.py
-│   └── rag_chatbot.py
-│
+├── notebooks/             Analysis, cleaning and training scripts
+├── docs/
 ├── Dockerfile
-├── docker-compose.yml
-├── .dockerignore
-├── .gitignore
-└── README.md
+└── docker-compose.yml
 ```
 
 ## 🤖 Machine Learning
@@ -152,13 +145,13 @@ cd CricketIQ
 
 ### 2. Configure Environment Variables
 
-Create a `.env` file in the project root:
+Copy `.env.example` to `.env` in the project root and set your key:
 
 ```env
 GROQ_API_KEY=your_groq_api_key
 ```
 
-Replace the placeholder with your own Groq API key.
+Replace the placeholder with your own Groq API key. The dashboard and predictions work without it; only the AI assistant needs it.
 
 Never upload your `.env` file or API key to GitHub.
 
@@ -194,7 +187,16 @@ npm install
 npm run dev
 ```
 
-Open the local frontend URL displayed in your terminal.
+Open the local frontend URL displayed in your terminal. To use a different backend address, copy `frontend/.env.example` to `frontend/.env` and edit `VITE_API_URL`.
+
+### 5. Run Tests
+
+```bash
+pip install -r requirements-dev.txt
+pytest
+```
+
+`requirements-dev.txt` also covers the analysis scripts and knowledge base rebuild (`python rag/build_knowledge_base.py`).
 
 ## 🐳 Docker Setup
 
