@@ -1,14 +1,17 @@
-import { Search } from "lucide-react";
-
 import SectionHeading from "../components/SectionHeading";
+import { formatDate } from "../utils/format";
 
 export default function MatchesSection({ matches }) {
   return (
     <section id="matches" className="section">
-      <SectionHeading tag="MATCH HISTORY" title="Recent Matches" aside={<Search size={20} />} />
+      <SectionHeading
+        tag="Match history"
+        title="Recent Matches"
+        aside={<span className="record-label">Latest {matches.length}</span>}
+      />
 
-      <div className="panel table-wrap">
-        <table>
+      <div className="panel table-wrap flush">
+        <table className="match-table">
           <thead>
             <tr>
               <th>Date</th>
@@ -22,11 +25,15 @@ export default function MatchesSection({ matches }) {
           <tbody>
             {matches.map((match) => (
               <tr key={match.Match_ID}>
-                <td>{match.Date}</td>
+                <td className="nowrap">{formatDate(match.Date)}</td>
                 <td>{match.Team1}</td>
                 <td>{match.Team2}</td>
-                <td className="highlight">{match.Match_Winner || "No result"}</td>
-                <td>{match.Venue}</td>
+                <td>
+                  <span className={match.Match_Winner ? "winner" : "winner none"}>
+                    {match.Match_Winner || "No result"}
+                  </span>
+                </td>
+                <td className="muted">{match.Venue}</td>
               </tr>
             ))}
           </tbody>

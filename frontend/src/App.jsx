@@ -11,21 +11,19 @@ import PlayersSection from "./sections/PlayersSection";
 import PredictionSection from "./sections/PredictionSection";
 import TeamsSection from "./sections/TeamsSection";
 
-import "./App.css";
-
 export default function App() {
   const { data, loading, error } = useDashboard();
   const { teams, teamStats, batting, bowling, matches, totalMatches } = data;
 
   return (
     <div className="app">
-      <Sidebar />
+      <Sidebar ready={!loading} />
 
       <main className="main-content">
-        <Topbar />
+        <Topbar loading={loading} offline={Boolean(error)} />
 
         {error && (
-          <div className="error-message">
+          <div className="error-message" role="alert">
             <CircleAlert size={20} />
             {error}
           </div>

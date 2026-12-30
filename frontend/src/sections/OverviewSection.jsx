@@ -1,31 +1,37 @@
 import { CalendarDays, Target, Trophy, Users } from "lucide-react";
 
 import StatCard from "../components/StatCard";
+import { formatNumber, splitPlayer } from "../utils/format";
 
 export default function OverviewSection({ teamCount, matchCount, topBatter, topBowler }) {
+  const batter = splitPlayer(topBatter?.Player ?? "N/A");
+  const bowler = splitPlayer(topBowler?.Player ?? "N/A");
+
   return (
     <section id="overview" className="stats-grid">
-      <StatCard icon={<Users />} title="Total Teams" value={teamCount} subtitle="Teams in dataset" />
+      <StatCard icon={<Users size={17} />} title="Total Teams" value={teamCount} subtitle="Teams in dataset" />
 
       <StatCard
-        icon={<CalendarDays />}
+        icon={<CalendarDays size={17} />}
         title="Total Matches"
-        value={matchCount}
+        value={formatNumber(matchCount)}
         subtitle="Available match records"
       />
 
       <StatCard
-        icon={<Trophy />}
+        icon={<Trophy size={17} />}
         title="Top Run Scorer"
-        value={topBatter?.Player ?? "N/A"}
-        subtitle={`${topBatter?.Runs_Clean ?? 0} runs`}
+        value={batter.name}
+        highlight={`${formatNumber(topBatter?.Runs_Clean)} runs`}
+        subtitle={batter.teams}
       />
 
       <StatCard
-        icon={<Target />}
+        icon={<Target size={17} />}
         title="Top Wicket Taker"
-        value={topBowler?.Player ?? "N/A"}
-        subtitle={`${topBowler?.Wkts_Clean ?? 0} wickets`}
+        value={bowler.name}
+        highlight={`${formatNumber(topBowler?.Wkts_Clean)} wickets`}
+        subtitle={bowler.teams}
       />
     </section>
   );

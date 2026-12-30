@@ -1,42 +1,68 @@
 import {
-  Activity, CalendarDays, MessageCircle, TrendingUp, Trophy, Users, Zap
+  CalendarDays, LayoutDashboard, MessageSquare, Sparkles, Trophy, Users, UserRound
 } from "lucide-react";
 
-const LINKS = [
-  { href: "#overview", label: "Overview", Icon: Activity },
-  { href: "#teams", label: "Teams", Icon: Users },
-  { href: "#players", label: "Players", Icon: TrendingUp },
-  { href: "#matches", label: "Matches", Icon: CalendarDays },
-  { href: "#prediction", label: "AI Prediction", Icon: Zap },
-  { href: "#chatbot", label: "AI Chatbot", Icon: MessageCircle }
+import { useActiveSection } from "../hooks/useActiveSection";
+
+const GROUPS = [
+  {
+    label: "Analytics",
+    links: [
+      { id: "overview", label: "Overview", Icon: LayoutDashboard },
+      { id: "teams", label: "Teams", Icon: Users },
+      { id: "players", label: "Players", Icon: UserRound },
+      { id: "matches", label: "Matches", Icon: CalendarDays }
+    ]
+  },
+  {
+    label: "Intelligence",
+    links: [
+      { id: "prediction", label: "AI Prediction", Icon: Sparkles },
+      { id: "chatbot", label: "AI Chatbot", Icon: MessageSquare }
+    ]
+  }
 ];
 
-export default function Sidebar() {
+const IDS = GROUPS.flatMap((group) => group.links.map((link) => link.id));
+
+export default function Sidebar({ ready }) {
+  const active = useActiveSection(IDS, ready);
+
   return (
     <aside className="sidebar">
       <div className="brand">
         <div className="brand-icon">
-          <Trophy size={25} />
+          <Trophy size={20} />
         </div>
 
         <div>
-          <h2>CricketIQ</h2>
-          <span>PSL INTELLIGENCE</span>
+          <strong>CricketIQ</strong>
+          <span>PSL Intelligence</span>
         </div>
       </div>
 
-      <div className="nav-label">MAIN MENU</div>
+      <nav className="nav" aria-label="Dashboard sections">
+        {GROUPS.map((group) => (
+          <div className="nav-group" key={group.label}>
+            <span className="nav-label">{group.label}</span>
 
-      {LINKS.map(({ href, label, Icon }, index) => (
-        <a key={href} href={href} className={index === 0 ? "nav-item active" : "nav-item"}>
-          <Icon size={19} /> {label}
-        </a>
-      ))}
+            {group.links.map(({ id, label, Icon }) => (
+              <a
+                key={id}
+                href={`#${id}`}
+                className={active === id ? "nav-item active" : "nav-item"}
+                aria-current={active === id ? "location" : undefined}
+              >
+                <Icon size={17} /> {label}
+              </a>
+            ))}
+          </div>
+        ))}
+      </nav>
 
       <div className="sidebar-bottom">
-        <div className="live-dot"></div>
-        <span>PSL DATA DASHBOARD</span>
-        <small>Powered by Machine Learning</small>
+        <strong>PSL Data Dashboard</strong>
+        <span>Powered by Machine Learning</span>
       </div>
     </aside>
   );

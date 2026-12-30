@@ -71,14 +71,9 @@ export default function ChatbotSection() {
   return (
     <section id="chatbot" className="section chatbot-section">
       <SectionHeading
-        tag="RETRIEVAL AUGMENTED GENERATION"
+        tag="Retrieval augmented generation"
         title="CricketIQ AI Assistant"
         description="Ask questions about PSL data, team performance, players, and machine learning experiments."
-        aside={
-          <div className="chat-heading-icon">
-            <MessageCircle size={25} />
-          </div>
-        }
       />
 
       <div className="panel chatbot-panel">

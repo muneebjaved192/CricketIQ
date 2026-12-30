@@ -1,75 +1,104 @@
 import {
-  Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis
+  Bar, BarChart, CartesianGrid, LabelList, ResponsiveContainer, Tooltip, XAxis, YAxis
 } from "recharts";
 
 import SectionHeading from "../components/SectionHeading";
 
+const AXIS_TICK = { fill: "var(--text-muted)", fontSize: 11 };
+
 const TOOLTIP_STYLE = {
-  background: "#111d30",
-  border: "1px solid #34445b",
-  borderRadius: 10
+  background: "var(--surface-raised)",
+  border: "1px solid var(--border-strong)",
+  borderRadius: 8,
+  fontSize: 12
 };
 
 export default function TeamsSection({ teamStats }) {
+  const ranked = [...teamStats].sort((a, b) => b.matches_won - a.matches_won);
+
   return (
     <section id="teams" className="section">
       <SectionHeading
-        tag="TEAM ANALYTICS"
+        tag="Team analytics"
         title="Team Performance"
         aside={<span className="record-label">Historical Data</span>}
       />
 
-      <div className="panel chart-panel">
-        {teamStats.length > 0 ? (
-          <ResponsiveContainer width="100%" height={320}>
-            <BarChart data={teamStats}>
-              <CartesianGrid strokeDasharray="3 3" stroke="#25344a" />
+      <div className="team-grid">
+        <div className="panel chart-panel">
+          <h3>Matches won</h3>
 
-              <XAxis
-                dataKey="team"
-                stroke="#aab7ca"
-                angle={-15}
-                textAnchor="end"
-                height={70}
-                interval={0}
-                tick={{ fontSize: 10 }}
-              />
+          {ranked.length > 0 ? (
+            <ResponsiveContainer width="100%" height={340}>
+              <BarChart data={ranked} layout="vertical" margin={{ top: 0, right: 34, bottom: 0, left: 0 }}>
+                <CartesianGrid horizontal={false} stroke="var(--border)" />
+                <XAxis type="number" tick={AXIS_TICK} tickLine={false} axisLine={false} />
 
-              <YAxis stroke="#aab7ca" />
-              <Tooltip contentStyle={TOOLTIP_STYLE} />
+                <YAxis
+                  type="category"
+                  dataKey="team"
+                  width={124}
+                  tick={AXIS_TICK}
+                  tickLine={false}
+                  axisLine={{ stroke: "var(--border-strong)" }}
+                  interval={0}
+                />
 
-              <Bar dataKey="matches_won" name="Matches Won" fill="#21d4a5" radius={[6, 6, 0, 0]} />
-            </BarChart>
-          </ResponsiveContainer>
-        ) : (
-          <p className="empty">Team statistics unavailable.</p>
-        )}
-      </div>
+                <Tooltip
+                  contentStyle={TOOLTIP_STYLE}
+                  itemStyle={{ color: "var(--text)" }}
+                  labelStyle={{ color: "var(--text-muted)" }}
+                  cursor={{ fill: "var(--hover)", stroke: "none" }}
+                />
 
-      <div className="panel table-wrap team-table">
-        <h3>Team Statistics</h3>
+                <Bar
+                  dataKey="matches_won"
+                  name="Matches Won"
+                  fill="var(--accent)"
+                  barSize={18}
+                  radius={[0, 4, 4, 0]}
+                >
+                  <LabelList dataKey="matches_won" position="right" fill="var(--text)" fontSize={11} />
+                </Bar>
+              </BarChart>
+            </ResponsiveContainer>
+          ) : (
+            <p className="empty">Team statistics unavailable.</p>
+          )}
+        </div>
 
-        <table>
-          <thead>
-            <tr>
-              <th>Team</th>
-              <th>Matches</th>
-              <th>Wins</th>
-              <th>Win Rate</th>
-            </tr>
-          </thead>
+        <div className="panel table-wrap team-table">
+          <h3>Team Statistics</h3>
 
-          <tbody>
-            {teamStats.map((team) => (
-              <tr key={team.team}>
-                <td>{team.team}</td>
-                <td>{team.matches_played}</td>
-                <td className="highlight">{team.matches_won}</td>
-                <td>{team.win_rate}%</td>
+          <table>
+            <thead>
+              <tr>
+                <th>Team</th>
+                <th className="num">Matches</th>
+                <th className="num">Wins</th>
+                <th>Win Rate</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+
+            <tbody>
+              {teamStats.map((team) => (
+                <tr key={team.team}>
+                  <td className="strong">{team.team}</td>
+                  <td className="num">{team.matches_played}</td>
+                  <td className="num">{team.matches_won}</td>
+                  <td>
+                    <div className="meter-cell">
+                      <span className="meter">
+                        <span style={{ width: `${team.win_rate}%` }}></span>
+                      </span>
+                      {team.win_rate}%
+                    </div>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
   );

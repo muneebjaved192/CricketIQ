@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Zap } from "lucide-react";
+import { CircleAlert, Sparkles, Zap } from "lucide-react";
 
 import { getErrorMessage, predictMatch } from "../api/client";
 import FormSelect from "../components/FormSelect";
@@ -22,28 +22,39 @@ const TOSS_DECISIONS = [
 
 function PredictionResult({ prediction }) {
   return (
-    <div className="prediction-result">
-      <span className="section-tag">PREDICTION RESULT</span>
+    <div className="prediction-result" aria-live="polite">
+      <span className="section-tag">Prediction result</span>
       <h2>{prediction.predicted_winner}</h2>
       <p>Predicted winner</p>
 
       <div className="score-row">
         <div>
-          <strong>{prediction.team1}</strong>
+          <strong><i className="key team1"></i>{prediction.team1}</strong>
           <span>{prediction.team1_relative_score}%</span>
         </div>
 
         <div>
-          <strong>{prediction.team2}</strong>
+          <strong><i className="key team2"></i>{prediction.team2}</strong>
           <span>{prediction.team2_relative_score}%</span>
         </div>
       </div>
 
       <div className="score-track">
         <div style={{ width: `${prediction.team1_relative_score}%` }}></div>
+        <div style={{ width: `${prediction.team2_relative_score}%` }}></div>
       </div>
 
       <small>{prediction.note}</small>
+    </div>
+  );
+}
+
+function PredictionPlaceholder({ predicting }) {
+  return (
+    <div className="prediction-placeholder" aria-live="polite">
+      <Sparkles size={22} />
+      <strong>{predicting ? "Analyzing match..." : "No prediction yet"}</strong>
+      <span>Choose both teams and the toss winner, then run the model.</span>
     </div>
   );
 }
@@ -52,9 +63,11 @@ export default function PredictionSection({ teams }) {
   const [form, setForm] = useState(INITIAL_FORM);
   const [prediction, setPrediction] = useState(null);
   const [predicting, setPredicting] = useState(false);
+  const [formError, setFormError] = useState("");
 
   const handleChange = (event) => {
     const { name, value } = event.target;
+    setFormError("");
 
     setForm((previous) => {
       const updated = { ...previous, [name]: value };
@@ -69,14 +82,15 @@ export default function PredictionSection({ teams }) {
 
   const handleSubmit = async (event) => {
     event.preventDefault();
+    setFormError("");
 
     if (!form.Team1 || !form.Team2 || !form.Toss_Winner) {
-      alert("Please select both teams and toss winner.");
+      setFormError("Please select both teams and toss winner.");
       return;
     }
 
     if (form.Team1 === form.Team2) {
-      alert("Please select two different teams.");
+      setFormError("Please select two different teams.");
       return;
     }
 
@@ -86,7 +100,7 @@ export default function PredictionSection({ teams }) {
       setPrediction(await predictMatch(form));
     } catch (error) {
       console.error("Prediction Error:", error);
-      alert(getErrorMessage(error, "Prediction failed. Please check backend."));
+      setFormError(getErrorMessage(error, "Prediction failed. Please check backend."));
     } finally {
       setPredicting(false);
     }
@@ -97,18 +111,13 @@ export default function PredictionSection({ teams }) {
   return (
     <section id="prediction" className="section prediction-section">
       <SectionHeading
-        tag="MACHINE LEARNING"
+        tag="Machine learning"
         title="AI Match Predictor"
         description="Predict a match winner using pre-match information."
-        aside={
-          <div className="ai-icon">
-            <Zap size={25} />
-          </div>
-        }
       />
 
-      <div className="panel prediction-panel">
-        <form onSubmit={handleSubmit}>
+      <div className="prediction-grid">
+        <form className="panel prediction-panel" onSubmit={handleSubmit} noValidate>
           <div className="form-grid">
             <FormSelect label="Team 1" placeholder="Select Team 1" options={teams} {...field("Team1")} />
             <FormSelect label="Team 2" placeholder="Select Team 2" options={teams} {...field("Team2")} />
@@ -125,12 +134,21 @@ export default function PredictionSection({ teams }) {
             <FormSelect label="Season" options={SEASONS} {...field("Season")} />
           </div>
 
+          {formError && (
+            <p className="form-error" role="alert">
+              <CircleAlert size={15} />
+              {formError}
+            </p>
+          )}
+
           <button className="predict-button" type="submit" disabled={predicting}>
             {predicting ? "Analyzing..." : <><Zap size={18} /> Predict Match Winner</>}
           </button>
         </form>
 
-        {prediction && <PredictionResult prediction={prediction} />}
+        {prediction
+          ? <PredictionResult prediction={prediction} />
+          : <PredictionPlaceholder predicting={predicting} />}
       </div>
     </section>
   );
