@@ -1,9 +1,10 @@
 
+from pathlib import Path
 import pandas as pd
 
 print("Loading PSL match dataset...")
 
-df = pd.read_csv("../dataset/cleaned/psl_matches.csv")
+df = pd.read_csv(str(Path(__file__).resolve().parents[1] / "dataset" / "cleaned" / "psl_matches.csv"))
 
 df = df.dropna(subset=["Match_Winner"]).copy()
 

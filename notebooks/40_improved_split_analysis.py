@@ -1,9 +1,10 @@
 
+from pathlib import Path
 import pandas as pd
 
 print("Loading complete PSL dataset...")
 
-df = pd.read_csv("../dataset/cleaned/psl_matches.csv")
+df = pd.read_csv(str(Path(__file__).resolve().parents[1] / "dataset" / "cleaned" / "psl_matches.csv"))
 
 df = df.dropna(subset=["Match_Winner"]).copy()
 
@@ -76,7 +77,7 @@ for team in sorted(testing_teams):
         print("Status: Available as winner class")
 
 # Save proposed split
-train_df.to_csv("improved_train_matches.csv", index=False)
-test_df.to_csv("improved_test_matches.csv", index=False)
+train_df.to_csv(str(Path(__file__).resolve().parent / "improved_train_matches.csv"), index=False)
+test_df.to_csv(str(Path(__file__).resolve().parent / "improved_test_matches.csv"), index=False)
 
 print("\nProposed split files saved successfully!")

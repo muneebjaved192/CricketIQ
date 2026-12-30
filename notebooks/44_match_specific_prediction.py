@@ -1,4 +1,5 @@
 
+from pathlib import Path
 import pandas as pd
 
 from sklearn.compose import ColumnTransformer
@@ -9,8 +10,8 @@ from sklearn.pipeline import Pipeline
 print("Loading training and testing datasets...")
 
 # Load datasets
-train_df = pd.read_csv("final_train_matches.csv")
-test_df = pd.read_csv("final_test_matches.csv")
+train_df = pd.read_csv(str(Path(__file__).resolve().parent / "final_train_matches.csv"))
+test_df = pd.read_csv(str(Path(__file__).resolve().parent / "final_test_matches.csv"))
 
 # Features
 categorical_features = [
@@ -138,7 +139,7 @@ print("Accuracy:", round(accuracy, 2), "%")
 
 # Save results
 results_df.to_csv(
-    "match_specific_predictions.csv",
+    str(Path(__file__).resolve().parent / "match_specific_predictions.csv"),
     index=False
 )
 

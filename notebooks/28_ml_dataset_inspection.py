@@ -1,8 +1,9 @@
 
+from pathlib import Path
 import pandas as pd
 import os
 
-base_path = r"D:\3rd semester\CricketIQ"
+base_path = str(Path(__file__).resolve().parents[1])
 
 files = [
     "Team records/Highest totals.csv",

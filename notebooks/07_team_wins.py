@@ -1,7 +1,8 @@
+from pathlib import Path
 import pandas as pd
 import matplotlib.pyplot as plt
 
-file_path = r"dataset\Pakistan Super League Datasets\Team records\Result summary of teams.csv"
+file_path = str(Path(__file__).resolve().parents[1] / "dataset" / "Pakistan Super League Datasets" / "Team records" / "Result summary of teams.csv")
 
 df = pd.read_csv(file_path)
 
@@ -29,7 +30,7 @@ plt.gca().invert_yaxis()
 plt.tight_layout()
 
 plt.savefig(
-    r"D:\3rd semester\CricketIQ\notebooks\charts\psl_team_wins_comparison.png",
+    str(Path(__file__).resolve().parents[1] / "notebooks" / "charts" / "psl_team_wins_comparison.png"),
     dpi=300
 )
 

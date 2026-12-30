@@ -1,4 +1,5 @@
 
+from pathlib import Path
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
@@ -6,8 +7,8 @@ import seaborn as sns
 print("Loading model evaluation results...")
 
 # Load evaluation files
-metrics = pd.read_csv("final_model_metrics.csv")
-report = pd.read_csv("final_classification_report.csv", index_col=0)
+metrics = pd.read_csv(str(Path(__file__).resolve().parent / "final_model_metrics.csv"))
+report = pd.read_csv(str(Path(__file__).resolve().parent / "final_classification_report.csv"), index_col=0)
 
 sns.set_theme(style="whitegrid")
 
@@ -39,7 +40,7 @@ plt.ylim(0, 1)
 plt.xticks(rotation=15)
 plt.tight_layout()
 
-plt.savefig("model_overall_performance.png", dpi=300)
+plt.savefig(str(Path(__file__).resolve().parent / "model_overall_performance.png"), dpi=300)
 plt.show()
 
 # --------------------------------
@@ -101,7 +102,7 @@ plt.xticks(rotation=35, ha="right")
 plt.legend(title="Metrics")
 plt.tight_layout()
 
-plt.savefig("precision_recall_comparison.png", dpi=300)
+plt.savefig(str(Path(__file__).resolve().parent / "precision_recall_comparison.png"), dpi=300)
 plt.show()
 
 print("\n===== VISUALIZATION COMPLETED =====")

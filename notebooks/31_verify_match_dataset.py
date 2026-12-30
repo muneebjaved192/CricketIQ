@@ -1,7 +1,8 @@
 
+from pathlib import Path
 import pandas as pd
 
-path = r"D:\3rd semester\CricketIQ\dataset\cleaned\psl_matches.csv"
+path = str(Path(__file__).resolve().parents[1] / "dataset" / "cleaned" / "psl_matches.csv")
 
 df = pd.read_csv(path)
 

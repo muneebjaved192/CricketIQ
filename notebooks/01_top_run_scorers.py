@@ -1,10 +1,11 @@
 
+from pathlib import Path
 import pandas as pd
 import matplotlib.pyplot as plt
 import os
 
 # Project paths
-base_path = r"D:\3rd semester\CricketIQ"
+base_path = str(Path(__file__).resolve().parents[1])
 
 file_path = os.path.join(
     base_path,

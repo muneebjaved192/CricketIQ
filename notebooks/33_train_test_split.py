@@ -1,7 +1,8 @@
 
+from pathlib import Path
 import pandas as pd
 
-path = r"D:\3rd semester\CricketIQ\dataset\cleaned\psl_ml_dataset.csv"
+path = str(Path(__file__).resolve().parents[1] / "dataset" / "cleaned" / "psl_ml_dataset.csv")
 
 df = pd.read_csv(path)
 
@@ -35,12 +36,12 @@ print(test_df["Match_Winner"].value_counts())
 
 # Save separate datasets
 train_df.to_csv(
-    r"D:\3rd semester\CricketIQ\dataset\cleaned\train_matches.csv",
+    str(Path(__file__).resolve().parents[1] / "dataset" / "cleaned" / "train_matches.csv"),
     index=False
 )
 
 test_df.to_csv(
-    r"D:\3rd semester\CricketIQ\dataset\cleaned\test_matches.csv",
+    str(Path(__file__).resolve().parents[1] / "dataset" / "cleaned" / "test_matches.csv"),
     index=False
 )
 

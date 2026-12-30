@@ -1,9 +1,10 @@
 
+from pathlib import Path
 import pandas as pd
 import numpy as np
 
 # Load match-specific predictions
-df = pd.read_csv("match_specific_predictions.csv")
+df = pd.read_csv(str(Path(__file__).resolve().parent / "match_specific_predictions.csv"))
 
 # Normalize the two teams' probabilities
 total = df["Team1_Probability"] + df["Team2_Probability"]
@@ -42,7 +43,7 @@ for index, row in df.iterrows():
     print(f"Correct: {row['Correct']}")
 
 # Save results
-df.to_csv("prediction_score_analysis.csv", index=False)
+df.to_csv(str(Path(__file__).resolve().parent / "prediction_score_analysis.csv"), index=False)
 
 print("\n===== ANALYSIS COMPLETED =====")
 print("Results saved: prediction_score_analysis.csv")

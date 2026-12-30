@@ -1,14 +1,15 @@
 
+from pathlib import Path
 import json
 import os
 import glob
 import pandas as pd
 
 # JSON dataset folder
-folder = r"D:\3rd semester\CricketIQ\dataset\psl_match_data"
+folder = str(Path(__file__).resolve().parents[1] / "dataset" / "psl_match_data")
 
 # Output CSV path
-output = r"D:\3rd semester\CricketIQ\dataset\cleaned\psl_matches.csv"
+output = str(Path(__file__).resolve().parents[1] / "dataset" / "cleaned" / "psl_matches.csv")
 
 files = glob.glob(os.path.join(folder, "*.json"))
 

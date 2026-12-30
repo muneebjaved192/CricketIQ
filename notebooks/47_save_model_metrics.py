@@ -1,4 +1,5 @@
 
+from pathlib import Path
 import pandas as pd
 from sklearn.metrics import (
     accuracy_score,
@@ -8,7 +9,7 @@ from sklearn.metrics import (
 )
 
 # Load predictions
-df = pd.read_csv("match_specific_predictions.csv")
+df = pd.read_csv(str(Path(__file__).resolve().parent / "match_specific_predictions.csv"))
 
 y_true = df["Actual_Winner"]
 y_pred = df["Predicted_Winner"]
@@ -37,7 +38,7 @@ metrics = {
 
 metrics_df = pd.DataFrame(metrics)
 
-metrics_df.to_csv("final_model_metrics.csv", index=False)
+metrics_df.to_csv(str(Path(__file__).resolve().parent / "final_model_metrics.csv"), index=False)
 
 print("\n===== MODEL METRICS SAVED =====")
 print(metrics_df.to_string(index=False))

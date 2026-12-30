@@ -1,4 +1,5 @@
 
+from pathlib import Path
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
@@ -14,7 +15,7 @@ from sklearn.metrics import (
 
 print("Loading prediction results...")
 
-df = pd.read_csv("match_specific_predictions.csv")
+df = pd.read_csv(str(Path(__file__).resolve().parent / "match_specific_predictions.csv"))
 
 # Actual and predicted winners
 y_true = df["Actual_Winner"]
@@ -74,7 +75,7 @@ print(classification_report(
     zero_division=0
 ))
 
-report_df.to_csv("final_classification_report.csv")
+report_df.to_csv(str(Path(__file__).resolve().parent / "final_classification_report.csv"))
 
 # Confusion matrix
 cm = confusion_matrix(
@@ -89,7 +90,7 @@ cm_df = pd.DataFrame(
     columns=labels
 )
 
-cm_df.to_csv("final_confusion_matrix.csv")
+cm_df.to_csv(str(Path(__file__).resolve().parent / "final_confusion_matrix.csv"))
 
 plt.figure(figsize=(11, 8))
 
@@ -108,7 +109,7 @@ plt.yticks(rotation=0)
 plt.tight_layout()
 
 plt.savefig(
-    "final_confusion_matrix.png",
+    str(Path(__file__).resolve().parent / "final_confusion_matrix.png"),
     dpi=300
 )
 
@@ -132,7 +133,7 @@ metrics = pd.DataFrame({
     ]
 })
 
-metrics.to_csv("final_model_metrics.csv", index=False)
+metrics.to_csv(str(Path(__file__).resolve().parent / "final_model_metrics.csv"), index=False)
 
 print("\n===== FILES SAVED SUCCESSFULLY =====")
 print("1. final_classification_report.csv")

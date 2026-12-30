@@ -1,7 +1,8 @@
+from pathlib import Path
 import pandas as pd
 import matplotlib.pyplot as plt
 
-file_path = r"dataset\Pakistan Super League Datasets\Team records\Highest totals.csv"
+file_path = str(Path(__file__).resolve().parents[1] / "dataset" / "Pakistan Super League Datasets" / "Team records" / "Highest totals.csv")
 
 df = pd.read_csv(file_path)
 
@@ -31,7 +32,7 @@ plt.xticks(rotation=45, ha="right")
 plt.tight_layout()
 
 plt.savefig(
-    r"D:\3rd semester\CricketIQ\notebooks\charts\top_10_highest_team_totals.png",
+    str(Path(__file__).resolve().parents[1] / "notebooks" / "charts" / "top_10_highest_team_totals.png"),
     dpi=300
 )
 

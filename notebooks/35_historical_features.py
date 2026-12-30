@@ -1,13 +1,14 @@
 
+from pathlib import Path
 import pandas as pd
 
 # =====================================
 # STEP 1: LOAD DATASET
 # =====================================
 
-input_path = r"D:\3rd semester\CricketIQ\dataset\cleaned\psl_ml_dataset.csv"
+input_path = str(Path(__file__).resolve().parents[1] / "dataset" / "cleaned" / "psl_ml_dataset.csv")
 
-output_path = r"D:\3rd semester\CricketIQ\dataset\cleaned\psl_historical_features.csv"
+output_path = str(Path(__file__).resolve().parents[1] / "dataset" / "cleaned" / "psl_historical_features.csv")
 
 df = pd.read_csv(input_path)
 

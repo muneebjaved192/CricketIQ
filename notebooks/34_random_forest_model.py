@@ -1,4 +1,5 @@
 
+from pathlib import Path
 import pandas as pd
 
 from sklearn.compose import ColumnTransformer
@@ -16,9 +17,9 @@ from sklearn.metrics import (
 # STEP 1: LOAD TRAINING AND TEST DATA
 # =====================================
 
-train_path = r"D:\3rd semester\CricketIQ\dataset\cleaned\train_matches.csv"
+train_path = str(Path(__file__).resolve().parents[1] / "dataset" / "cleaned" / "train_matches.csv")
 
-test_path = r"D:\3rd semester\CricketIQ\dataset\cleaned\test_matches.csv"
+test_path = str(Path(__file__).resolve().parents[1] / "dataset" / "cleaned" / "test_matches.csv")
 
 train_df = pd.read_csv(train_path)
 

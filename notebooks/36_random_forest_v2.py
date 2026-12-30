@@ -1,4 +1,5 @@
 
+from pathlib import Path
 import pandas as pd
 
 from sklearn.compose import ColumnTransformer
@@ -16,7 +17,7 @@ from sklearn.metrics import (
 # STEP 1: LOAD HISTORICAL DATASET
 # =====================================
 
-path = r"D:\3rd semester\CricketIQ\dataset\cleaned\psl_historical_features.csv"
+path = str(Path(__file__).resolve().parents[1] / "dataset" / "cleaned" / "psl_historical_features.csv")
 
 df = pd.read_csv(path)
 

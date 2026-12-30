@@ -1,4 +1,5 @@
 
+from pathlib import Path
 import pandas as pd
 
 from sklearn.compose import ColumnTransformer
@@ -15,8 +16,8 @@ from sklearn.metrics import (
 print("Loading final training and testing datasets...")
 
 # Load our new split
-train_df = pd.read_csv("final_train_matches.csv")
-test_df = pd.read_csv("final_test_matches.csv")
+train_df = pd.read_csv(str(Path(__file__).resolve().parent / "final_train_matches.csv"))
+test_df = pd.read_csv(str(Path(__file__).resolve().parent / "final_test_matches.csv"))
 
 # Selected pre-match features
 categorical_features = [
@@ -142,7 +143,7 @@ results_df["Correct_Prediction"] = (
 )
 
 results_df.to_csv(
-    "improved_rf_predictions.csv",
+    str(Path(__file__).resolve().parent / "improved_rf_predictions.csv"),
     index=False
 )
 

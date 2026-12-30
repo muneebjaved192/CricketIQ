@@ -1,4 +1,5 @@
 
+from pathlib import Path
 import pandas as pd
 
 from sklearn.compose import ColumnTransformer
@@ -11,8 +12,8 @@ from sklearn.metrics import accuracy_score
 print("Loading training and testing data...")
 
 # Load datasets
-train_df = pd.read_csv("../dataset/cleaned/train_matches.csv")
-test_df = pd.read_csv("../dataset/cleaned/test_matches.csv")
+train_df = pd.read_csv(str(Path(__file__).resolve().parents[1] / "dataset" / "cleaned" / "train_matches.csv"))
+test_df = pd.read_csv(str(Path(__file__).resolve().parents[1] / "dataset" / "cleaned" / "test_matches.csv"))
 
 # Features and target
 categorical_features = [
