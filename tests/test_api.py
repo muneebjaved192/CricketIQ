@@ -52,6 +52,14 @@ def test_super_over_matches_have_a_winner():
     assert super_overs["Match_Winner"].notna().all()
 
 
+def test_prediction_rejects_unknown_toss_decision():
+    assert client.post("/predict", json={**MATCH, "Toss_Decision": "swim"}).status_code == 422
+
+
+def test_chat_rejects_very_long_question():
+    assert client.post("/chat", json={"question": "a" * 1001}).status_code == 422
+
+
 def test_chat_rejects_empty_question():
     assert client.post("/chat", json={"question": "  "}).status_code == 400
 
