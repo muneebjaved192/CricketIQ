@@ -46,7 +46,7 @@ for file_path in files:
 
         "Toss_Decision": toss.get("decision"),
 
-        "Match_Winner": outcome.get("winner"),
+        "Match_Winner": outcome.get("winner") or outcome.get("eliminator"),
 
         "Outcome_Method": outcome.get("method")
     }

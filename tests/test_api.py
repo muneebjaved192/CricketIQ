@@ -3,6 +3,7 @@ from fastapi.testclient import TestClient
 
 from backend.main import app
 from backend.services import chat
+from backend.services.data import load_csv
 
 client = TestClient(app)
 
@@ -43,6 +44,12 @@ def test_prediction_scores_add_up():
 def test_prediction_rejects_same_team():
     payload = {**MATCH, "Team2": MATCH["Team1"]}
     assert client.post("/predict", json=payload).status_code == 400
+
+
+def test_super_over_matches_have_a_winner():
+    matches = load_csv("psl_matches.csv")
+    super_overs = matches[matches["Match_ID"].isin([1128829, 1128841, 1211672, 1293029])]
+    assert super_overs["Match_Winner"].notna().all()
 
 
 def test_chat_rejects_empty_question():
