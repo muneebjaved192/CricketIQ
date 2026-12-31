@@ -1,0 +1,10 @@
+Metric,Value
+Training matches,283.0
+Testing matches,71.0
+Accuracy,53.52
+Known-team matches,63.0
+Known-team accuracy,58.73
+Weighted precision,60.63
+Weighted recall,53.52
+Weighted F1-score,52.43
+Toss winner baseline,54.93

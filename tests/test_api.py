@@ -58,6 +58,14 @@ def test_prediction_rejects_same_team():
     assert client.post("/predict", json=payload).status_code == 400
 
 
+def test_prediction_does_not_depend_on_team_order():
+    first = client.post("/predict", json=MATCH).json()
+    swapped = {**MATCH, "Team1": MATCH["Team2"], "Team2": MATCH["Team1"]}
+    second = client.post("/predict", json=swapped).json()
+    assert first["predicted_winner"] == second["predicted_winner"]
+    assert first["team1_relative_score"] == second["team2_relative_score"]
+
+
 def test_super_over_matches_have_a_winner():
     matches = load_csv("psl_matches.csv")
     super_overs = matches[matches["Match_ID"].isin([1128829, 1128841, 1211672, 1293029])]

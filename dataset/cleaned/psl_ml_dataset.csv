@@ -55,6 +55,7 @@ Date,Season,Team1,Team2,Venue,Toss_Winner,Toss_Decision,Match_Winner
 2018-02-26,2017/18,Karachi Kings,Lahore Qalandars,Dubai International Cricket Stadium,Karachi Kings,bat,Karachi Kings
 2018-02-28,2017/18,Islamabad United,Quetta Gladiators,Sharjah Cricket Stadium,Quetta Gladiators,field,Quetta Gladiators
 2018-03-01,2017/18,Quetta Gladiators,Peshawar Zalmi,Sharjah Cricket Stadium,Peshawar Zalmi,field,Peshawar Zalmi
+2018-03-02,2017/18,Lahore Qalandars,Islamabad United,Sharjah Cricket Stadium,Lahore Qalandars,field,Islamabad United
 2018-03-03,2017/18,Multan Sultans,Quetta Gladiators,Sharjah Cricket Stadium,Multan Sultans,field,Multan Sultans
 2018-03-03,2017/18,Peshawar Zalmi,Lahore Qalandars,Sharjah Cricket Stadium,Lahore Qalandars,bat,Peshawar Zalmi
 2018-03-04,2017/18,Islamabad United,Karachi Kings,Sharjah Cricket Stadium,Islamabad United,field,Islamabad United
@@ -62,16 +63,17 @@ Date,Season,Team1,Team2,Venue,Toss_Winner,Toss_Decision,Match_Winner
 2018-03-07,2017/18,Multan Sultans,Quetta Gladiators,Dubai International Cricket Stadium,Quetta Gladiators,field,Quetta Gladiators
 2018-03-08,2017/18,Islamabad United,Lahore Qalandars,Dubai International Cricket Stadium,Islamabad United,field,Islamabad United
 2018-03-08,2017/18,Karachi Kings,Quetta Gladiators,Dubai International Cricket Stadium,Karachi Kings,field,Quetta Gladiators
-2018-03-09,2017/18,Multan Sultans,Lahore Qalandars,Dubai International Cricket Stadium,Multan Sultans,bat,Lahore Qalandars
 2018-03-09,2017/18,Peshawar Zalmi,Islamabad United,Dubai International Cricket Stadium,Peshawar Zalmi,field,Islamabad United
-2018-03-10,2017/18,Multan Sultans,Karachi Kings,Dubai International Cricket Stadium,Multan Sultans,field,Karachi Kings
+2018-03-09,2017/18,Multan Sultans,Lahore Qalandars,Dubai International Cricket Stadium,Multan Sultans,bat,Lahore Qalandars
 2018-03-10,2017/18,Peshawar Zalmi,Quetta Gladiators,Dubai International Cricket Stadium,Quetta Gladiators,field,Quetta Gladiators
+2018-03-10,2017/18,Multan Sultans,Karachi Kings,Dubai International Cricket Stadium,Multan Sultans,field,Karachi Kings
+2018-03-11,2017/18,Karachi Kings,Lahore Qalandars,Dubai International Cricket Stadium,Lahore Qalandars,field,Lahore Qalandars
 2018-03-13,2017/18,Multan Sultans,Islamabad United,Sharjah Cricket Stadium,Multan Sultans,field,Islamabad United
 2018-03-14,2017/18,Quetta Gladiators,Lahore Qalandars,Sharjah Cricket Stadium,Quetta Gladiators,field,Lahore Qalandars
 2018-03-15,2017/18,Quetta Gladiators,Islamabad United,Sharjah Cricket Stadium,Quetta Gladiators,bat,Islamabad United
 2018-03-15,2017/18,Peshawar Zalmi,Karachi Kings,Sharjah Cricket Stadium,Peshawar Zalmi,bat,Peshawar Zalmi
-2018-03-16,2017/18,Peshawar Zalmi,Lahore Qalandars,Sharjah Cricket Stadium,Lahore Qalandars,bat,Peshawar Zalmi
 2018-03-16,2017/18,Islamabad United,Karachi Kings,Sharjah Cricket Stadium,Karachi Kings,field,Karachi Kings
+2018-03-16,2017/18,Peshawar Zalmi,Lahore Qalandars,Sharjah Cricket Stadium,Lahore Qalandars,bat,Peshawar Zalmi
 2018-03-18,2017/18,Islamabad United,Karachi Kings,Dubai International Cricket Stadium,Karachi Kings,bat,Islamabad United
 2018-03-20,2017/18,Peshawar Zalmi,Quetta Gladiators,"Gaddafi Stadium, Lahore",Quetta Gladiators,field,Peshawar Zalmi
 2018-03-21,2017/18,Karachi Kings,Peshawar Zalmi,"Gaddafi Stadium, Lahore",Karachi Kings,field,Peshawar Zalmi
@@ -81,12 +83,12 @@ Date,Season,Team1,Team2,Venue,Toss_Winner,Toss_Decision,Match_Winner
 2019-02-15,2018/19,Peshawar Zalmi,Quetta Gladiators,Dubai International Cricket Stadium,Quetta Gladiators,field,Quetta Gladiators
 2019-02-16,2018/19,Islamabad United,Multan Sultans,Dubai International Cricket Stadium,Multan Sultans,field,Multan Sultans
 2019-02-16,2018/19,Karachi Kings,Lahore Qalandars,Dubai International Cricket Stadium,Karachi Kings,field,Lahore Qalandars
-2019-02-17,2018/19,Islamabad United,Quetta Gladiators,Dubai International Cricket Stadium,Quetta Gladiators,field,Quetta Gladiators
 2019-02-17,2018/19,Lahore Qalandars,Peshawar Zalmi,Dubai International Cricket Stadium,Peshawar Zalmi,field,Peshawar Zalmi
+2019-02-17,2018/19,Islamabad United,Quetta Gladiators,Dubai International Cricket Stadium,Quetta Gladiators,field,Quetta Gladiators
 2019-02-20,2018/19,Multan Sultans,Quetta Gladiators,Sharjah Cricket Stadium,Quetta Gladiators,field,Quetta Gladiators
 2019-02-21,2018/19,Karachi Kings,Peshawar Zalmi,Sharjah Cricket Stadium,Karachi Kings,field,Peshawar Zalmi
-2019-02-22,2018/19,Lahore Qalandars,Multan Sultans,Sharjah Cricket Stadium,Lahore Qalandars,field,Lahore Qalandars
 2019-02-22,2018/19,Islamabad United,Peshawar Zalmi,Sharjah Cricket Stadium,Peshawar Zalmi,field,Islamabad United
+2019-02-22,2018/19,Lahore Qalandars,Multan Sultans,Sharjah Cricket Stadium,Lahore Qalandars,field,Lahore Qalandars
 2019-02-23,2018/19,Islamabad United,Karachi Kings,Sharjah Cricket Stadium,Islamabad United,field,Islamabad United
 2019-02-23,2018/19,Lahore Qalandars,Quetta Gladiators,Sharjah Cricket Stadium,Quetta Gladiators,field,Quetta Gladiators
 2019-02-24,2018/19,Karachi Kings,Quetta Gladiators,Sharjah Cricket Stadium,Karachi Kings,field,Karachi Kings
@@ -94,18 +96,18 @@ Date,Season,Team1,Team2,Venue,Toss_Winner,Toss_Decision,Match_Winner
 2019-02-26,2018/19,Islamabad United,Multan Sultans,Dubai International Cricket Stadium,Multan Sultans,field,Multan Sultans
 2019-02-27,2018/19,Lahore Qalandars,Quetta Gladiators,Dubai International Cricket Stadium,Lahore Qalandars,field,Lahore Qalandars
 2019-02-27,2018/19,Islamabad United,Karachi Kings,Dubai International Cricket Stadium,Islamabad United,field,Islamabad United
-2019-02-28,2018/19,Multan Sultans,Peshawar Zalmi,Dubai International Cricket Stadium,Peshawar Zalmi,field,Peshawar Zalmi
 2019-02-28,2018/19,Karachi Kings,Lahore Qalandars,Dubai International Cricket Stadium,Karachi Kings,field,Karachi Kings
-2019-03-01,2018/19,Islamabad United,Peshawar Zalmi,Dubai International Cricket Stadium,Peshawar Zalmi,field,Peshawar Zalmi
+2019-02-28,2018/19,Multan Sultans,Peshawar Zalmi,Dubai International Cricket Stadium,Peshawar Zalmi,field,Peshawar Zalmi
 2019-03-01,2018/19,Multan Sultans,Quetta Gladiators,Dubai International Cricket Stadium,Quetta Gladiators,field,Quetta Gladiators
+2019-03-01,2018/19,Islamabad United,Peshawar Zalmi,Dubai International Cricket Stadium,Peshawar Zalmi,field,Peshawar Zalmi
 2019-03-04,2018/19,Peshawar Zalmi,Quetta Gladiators,"Sheikh Zayed Stadium, Abu Dhabi",Quetta Gladiators,field,Quetta Gladiators
 2019-03-04,2018/19,Karachi Kings,Multan Sultans,"Sheikh Zayed Stadium, Abu Dhabi",Karachi Kings,field,Karachi Kings
 2019-03-05,2018/19,Islamabad United,Quetta Gladiators,"Sheikh Zayed Stadium, Abu Dhabi",Islamabad United,field,Quetta Gladiators
 2019-03-05,2018/19,Lahore Qalandars,Peshawar Zalmi,"Sheikh Zayed Stadium, Abu Dhabi",Peshawar Zalmi,field,Peshawar Zalmi
 2019-03-09,2018/19,Lahore Qalandars,Islamabad United,"National Stadium, Karachi",Lahore Qalandars,field,Islamabad United
 2019-03-10,2018/19,Karachi Kings,Quetta Gladiators,"National Stadium, Karachi",Quetta Gladiators,field,Karachi Kings
-2019-03-11,2018/19,Lahore Qalandars,Multan Sultans,"National Stadium, Karachi",Multan Sultans,field,Multan Sultans
 2019-03-11,2018/19,Karachi Kings,Peshawar Zalmi,"National Stadium, Karachi",Karachi Kings,field,Peshawar Zalmi
+2019-03-11,2018/19,Lahore Qalandars,Multan Sultans,"National Stadium, Karachi",Multan Sultans,field,Multan Sultans
 2019-03-13,2018/19,Peshawar Zalmi,Quetta Gladiators,"National Stadium, Karachi",Peshawar Zalmi,field,Quetta Gladiators
 2019-03-14,2018/19,Islamabad United,Karachi Kings,"National Stadium, Karachi",Karachi Kings,bat,Islamabad United
 2019-03-15,2018/19,Islamabad United,Peshawar Zalmi,"National Stadium, Karachi",Islamabad United,field,Peshawar Zalmi
@@ -113,24 +115,24 @@ Date,Season,Team1,Team2,Venue,Toss_Winner,Toss_Decision,Match_Winner
 2020-02-20,2019/20,Islamabad United,Quetta Gladiators,"National Stadium, Karachi",Quetta Gladiators,field,Quetta Gladiators
 2020-02-21,2019/20,Karachi Kings,Peshawar Zalmi,"National Stadium, Karachi",Peshawar Zalmi,field,Karachi Kings
 2020-02-21,2019/20,Lahore Qalandars,Multan Sultans,"Gaddafi Stadium, Lahore",Multan Sultans,field,Multan Sultans
-2020-02-22,2019/20,Peshawar Zalmi,Quetta Gladiators,"National Stadium, Karachi",Peshawar Zalmi,field,Peshawar Zalmi
 2020-02-22,2019/20,Islamabad United,Multan Sultans,"Gaddafi Stadium, Lahore",Islamabad United,field,Islamabad United
-2020-02-23,2019/20,Karachi Kings,Quetta Gladiators,"National Stadium, Karachi",Karachi Kings,bat,Quetta Gladiators
+2020-02-22,2019/20,Peshawar Zalmi,Quetta Gladiators,"National Stadium, Karachi",Peshawar Zalmi,field,Peshawar Zalmi
 2020-02-23,2019/20,Lahore Qalandars,Islamabad United,"Gaddafi Stadium, Lahore",Islamabad United,field,Islamabad United
+2020-02-23,2019/20,Karachi Kings,Quetta Gladiators,"National Stadium, Karachi",Karachi Kings,bat,Quetta Gladiators
 2020-02-26,2019/20,Multan Sultans,Peshawar Zalmi,Multan Cricket Stadium,Multan Sultans,field,Multan Sultans
 2020-02-27,2019/20,Islamabad United,Quetta Gladiators,Rawalpindi Cricket Stadium,Quetta Gladiators,field,Quetta Gladiators
-2020-02-28,2019/20,Multan Sultans,Karachi Kings,Multan Cricket Stadium,Karachi Kings,field,Multan Sultans
 2020-02-28,2019/20,Lahore Qalandars,Peshawar Zalmi,Rawalpindi Cricket Stadium,Lahore Qalandars,field,Peshawar Zalmi
+2020-02-28,2019/20,Multan Sultans,Karachi Kings,Multan Cricket Stadium,Karachi Kings,field,Multan Sultans
 2020-02-29,2019/20,Multan Sultans,Quetta Gladiators,Multan Cricket Stadium,Multan Sultans,bat,Multan Sultans
 2020-03-01,2019/20,Islamabad United,Karachi Kings,Rawalpindi Cricket Stadium,Karachi Kings,field,Karachi Kings
 2020-03-02,2019/20,Karachi Kings,Peshawar Zalmi,Rawalpindi Cricket Stadium,Karachi Kings,field,Karachi Kings
 2020-03-03,2019/20,Lahore Qalandars,Quetta Gladiators,"Gaddafi Stadium, Lahore",Quetta Gladiators,field,Lahore Qalandars
 2020-03-04,2019/20,Lahore Qalandars,Islamabad United,"Gaddafi Stadium, Lahore",Lahore Qalandars,field,Islamabad United
 2020-03-05,2019/20,Peshawar Zalmi,Quetta Gladiators,Rawalpindi Cricket Stadium,Quetta Gladiators,field,Peshawar Zalmi
-2020-03-07,2019/20,Lahore Qalandars,Quetta Gladiators,"Gaddafi Stadium, Lahore",Lahore Qalandars,field,Lahore Qalandars
 2020-03-07,2019/20,Islamabad United,Peshawar Zalmi,Rawalpindi Cricket Stadium,Peshawar Zalmi,field,Peshawar Zalmi
-2020-03-08,2019/20,Islamabad United,Multan Sultans,Rawalpindi Cricket Stadium,Multan Sultans,field,Multan Sultans
+2020-03-07,2019/20,Lahore Qalandars,Quetta Gladiators,"Gaddafi Stadium, Lahore",Lahore Qalandars,field,Lahore Qalandars
 2020-03-08,2019/20,Lahore Qalandars,Karachi Kings,"Gaddafi Stadium, Lahore",Lahore Qalandars,field,Lahore Qalandars
+2020-03-08,2019/20,Islamabad United,Multan Sultans,Rawalpindi Cricket Stadium,Multan Sultans,field,Multan Sultans
 2020-03-10,2019/20,Lahore Qalandars,Peshawar Zalmi,"Gaddafi Stadium, Lahore",Lahore Qalandars,field,Lahore Qalandars
 2020-03-12,2019/20,Karachi Kings,Lahore Qalandars,"National Stadium, Karachi",Karachi Kings,field,Karachi Kings
 2020-03-13,2019/20,Multan Sultans,Peshawar Zalmi,"National Stadium, Karachi",Peshawar Zalmi,field,Multan Sultans
@@ -138,6 +140,7 @@ Date,Season,Team1,Team2,Venue,Toss_Winner,Toss_Decision,Match_Winner
 2020-03-15,2019/20,Lahore Qalandars,Multan Sultans,"Gaddafi Stadium, Lahore",Lahore Qalandars,field,Lahore Qalandars
 2020-03-15,2019/20,Karachi Kings,Quetta Gladiators,"National Stadium, Karachi",Karachi Kings,bat,Quetta Gladiators
 2020-11-14,2020/21,Peshawar Zalmi,Lahore Qalandars,"National Stadium, Karachi",Lahore Qalandars,field,Lahore Qalandars
+2020-11-14,2020/21,Multan Sultans,Karachi Kings,"National Stadium, Karachi",Karachi Kings,field,Karachi Kings
 2020-11-15,2020/21,Lahore Qalandars,Multan Sultans,"National Stadium, Karachi",Multan Sultans,field,Lahore Qalandars
 2020-11-17,2020/21,Lahore Qalandars,Karachi Kings,"National Stadium, Karachi",Lahore Qalandars,bat,Karachi Kings
 2021-02-20,2020/21,Quetta Gladiators,Karachi Kings,"National Stadium, Karachi",Karachi Kings,field,Karachi Kings
@@ -146,10 +149,10 @@ Date,Season,Team1,Team2,Venue,Toss_Winner,Toss_Decision,Match_Winner
 2021-02-22,2020/21,Quetta Gladiators,Lahore Qalandars,"National Stadium, Karachi",Lahore Qalandars,field,Lahore Qalandars
 2021-02-23,2020/21,Multan Sultans,Peshawar Zalmi,"National Stadium, Karachi",Peshawar Zalmi,field,Peshawar Zalmi
 2021-02-24,2020/21,Karachi Kings,Islamabad United,"National Stadium, Karachi",Islamabad United,field,Islamabad United
-2021-02-26,2020/21,Lahore Qalandars,Multan Sultans,"National Stadium, Karachi",Multan Sultans,field,Multan Sultans
 2021-02-26,2020/21,Quetta Gladiators,Peshawar Zalmi,"National Stadium, Karachi",Peshawar Zalmi,field,Peshawar Zalmi
-2021-02-27,2020/21,Multan Sultans,Karachi Kings,"National Stadium, Karachi",Karachi Kings,field,Karachi Kings
+2021-02-26,2020/21,Lahore Qalandars,Multan Sultans,"National Stadium, Karachi",Multan Sultans,field,Multan Sultans
 2021-02-27,2020/21,Islamabad United,Peshawar Zalmi,"National Stadium, Karachi",Peshawar Zalmi,field,Peshawar Zalmi
+2021-02-27,2020/21,Multan Sultans,Karachi Kings,"National Stadium, Karachi",Karachi Kings,field,Karachi Kings
 2021-02-28,2020/21,Karachi Kings,Lahore Qalandars,"National Stadium, Karachi",Lahore Qalandars,field,Lahore Qalandars
 2021-03-02,2020/21,Quetta Gladiators,Islamabad United,"National Stadium, Karachi",Islamabad United,field,Islamabad United
 2021-03-03,2020/21,Peshawar Zalmi,Karachi Kings,"National Stadium, Karachi",Karachi Kings,field,Karachi Kings
@@ -159,11 +162,11 @@ Date,Season,Team1,Team2,Venue,Toss_Winner,Toss_Decision,Match_Winner
 2021-06-10,2021,Lahore Qalandars,Peshawar Zalmi,"Sheikh Zayed Stadium, Abu Dhabi",Peshawar Zalmi,field,Lahore Qalandars
 2021-06-11,2021,Quetta Gladiators,Islamabad United,"Sheikh Zayed Stadium, Abu Dhabi",Islamabad United,field,Islamabad United
 2021-06-12,2021,Peshawar Zalmi,Quetta Gladiators,"Sheikh Zayed Stadium, Abu Dhabi",Quetta Gladiators,field,Peshawar Zalmi
-2021-06-13,2021,Islamabad United,Lahore Qalandars,"Sheikh Zayed Stadium, Abu Dhabi",Islamabad United,bat,Islamabad United
 2021-06-13,2021,Peshawar Zalmi,Multan Sultans,"Sheikh Zayed Stadium, Abu Dhabi",Multan Sultans,field,Multan Sultans
+2021-06-13,2021,Islamabad United,Lahore Qalandars,"Sheikh Zayed Stadium, Abu Dhabi",Islamabad United,bat,Islamabad United
 2021-06-14,2021,Karachi Kings,Islamabad United,"Sheikh Zayed Stadium, Abu Dhabi",Islamabad United,field,Islamabad United
-2021-06-15,2021,Karachi Kings,Peshawar Zalmi,"Sheikh Zayed Stadium, Abu Dhabi",Peshawar Zalmi,field,Peshawar Zalmi
 2021-06-15,2021,Quetta Gladiators,Lahore Qalandars,"Sheikh Zayed Stadium, Abu Dhabi",Lahore Qalandars,field,Quetta Gladiators
+2021-06-15,2021,Karachi Kings,Peshawar Zalmi,"Sheikh Zayed Stadium, Abu Dhabi",Peshawar Zalmi,field,Peshawar Zalmi
 2021-06-16,2021,Multan Sultans,Quetta Gladiators,"Sheikh Zayed Stadium, Abu Dhabi",Quetta Gladiators,field,Multan Sultans
 2021-06-17,2021,Karachi Kings,Lahore Qalandars,"Sheikh Zayed Stadium, Abu Dhabi",Karachi Kings,bat,Karachi Kings
 2021-06-17,2021,Islamabad United,Peshawar Zalmi,"Sheikh Zayed Stadium, Abu Dhabi",Peshawar Zalmi,field,Islamabad United
@@ -203,6 +206,7 @@ Date,Season,Team1,Team2,Venue,Toss_Winner,Toss_Decision,Match_Winner
 2022-02-19,2021/22,Lahore Qalandars,Islamabad United,"Gaddafi Stadium, Lahore",Lahore Qalandars,bat,Lahore Qalandars
 2022-02-20,2021/22,Quetta Gladiators,Karachi Kings,"Gaddafi Stadium, Lahore",Quetta Gladiators,bat,Quetta Gladiators
 2022-02-20,2021/22,Islamabad United,Multan Sultans,"Gaddafi Stadium, Lahore",Islamabad United,bat,Multan Sultans
+2022-02-21,2021/22,Peshawar Zalmi,Lahore Qalandars,"Gaddafi Stadium, Lahore",Peshawar Zalmi,bat,Peshawar Zalmi
 2022-02-23,2021/22,Multan Sultans,Lahore Qalandars,"Gaddafi Stadium, Lahore",Lahore Qalandars,field,Multan Sultans
 2022-02-24,2021/22,Peshawar Zalmi,Islamabad United,"Gaddafi Stadium, Lahore",Peshawar Zalmi,bat,Islamabad United
 2022-02-25,2021/22,Lahore Qalandars,Islamabad United,"Gaddafi Stadium, Lahore",Lahore Qalandars,bat,Lahore Qalandars
@@ -313,8 +317,8 @@ Date,Season,Team1,Team2,Venue,Toss_Winner,Toss_Decision,Match_Winner
 2026-03-29,2026,Quetta Gladiators,Hyderabad Kingsmen,"Gaddafi Stadium, Lahore",Quetta Gladiators,bat,Quetta Gladiators
 2026-03-29,2026,Lahore Qalandars,Karachi Kings,"Gaddafi Stadium, Lahore",Lahore Qalandars,bat,Karachi Kings
 2026-04-01,2026,Hyderabad Kingsmen,Multan Sultans,"Gaddafi Stadium, Lahore",Hyderabad Kingsmen,bat,Multan Sultans
-2026-04-02,2026,Rawalpindiz,Karachi Kings,"Gaddafi Stadium, Lahore",Karachi Kings,field,Karachi Kings
 2026-04-02,2026,Quetta Gladiators,Islamabad United,"Gaddafi Stadium, Lahore",Quetta Gladiators,bat,Islamabad United
+2026-04-02,2026,Rawalpindiz,Karachi Kings,"Gaddafi Stadium, Lahore",Karachi Kings,field,Karachi Kings
 2026-04-03,2026,Lahore Qalandars,Multan Sultans,"Gaddafi Stadium, Lahore",Multan Sultans,field,Lahore Qalandars
 2026-04-04,2026,Rawalpindiz,Islamabad United,"Gaddafi Stadium, Lahore",Islamabad United,field,Islamabad United
 2026-04-05,2026,Quetta Gladiators,Multan Sultans,"Gaddafi Stadium, Lahore",Multan Sultans,field,Multan Sultans
@@ -336,10 +340,10 @@ Date,Season,Team1,Team2,Venue,Toss_Winner,Toss_Decision,Match_Winner
 2026-04-19,2026,Peshawar Zalmi,Quetta Gladiators,"National Bank Cricket Arena, Karachi",Quetta Gladiators,field,Peshawar Zalmi
 2026-04-21,2026,Lahore Qalandars,Quetta Gladiators,"Gaddafi Stadium, Lahore",Lahore Qalandars,bat,Lahore Qalandars
 2026-04-21,2026,Rawalpindiz,Multan Sultans,"National Bank Cricket Arena, Karachi",Rawalpindiz,bat,Multan Sultans
-2026-04-22,2026,Karachi Kings,Peshawar Zalmi,"Gaddafi Stadium, Lahore",Karachi Kings,bat,Peshawar Zalmi
 2026-04-22,2026,Multan Sultans,Hyderabad Kingsmen,"National Bank Cricket Arena, Karachi",Hyderabad Kingsmen,field,Hyderabad Kingsmen
-2026-04-23,2026,Islamabad United,Rawalpindiz,"National Bank Cricket Arena, Karachi",Rawalpindiz,field,Rawalpindiz
+2026-04-22,2026,Karachi Kings,Peshawar Zalmi,"Gaddafi Stadium, Lahore",Karachi Kings,bat,Peshawar Zalmi
 2026-04-23,2026,Lahore Qalandars,Karachi Kings,"Gaddafi Stadium, Lahore",Karachi Kings,field,Karachi Kings
+2026-04-23,2026,Islamabad United,Rawalpindiz,"National Bank Cricket Arena, Karachi",Rawalpindiz,field,Rawalpindiz
 2026-04-24,2026,Hyderabad Kingsmen,Islamabad United,"National Bank Cricket Arena, Karachi",Islamabad United,field,Islamabad United
 2026-04-25,2026,Peshawar Zalmi,Lahore Qalandars,"Gaddafi Stadium, Lahore",Lahore Qalandars,field,Lahore Qalandars
 2026-04-25,2026,Quetta Gladiators,Karachi Kings,"Gaddafi Stadium, Lahore",Karachi Kings,field,Karachi Kings

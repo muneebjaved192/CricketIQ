@@ -24,7 +24,8 @@ def predict_winner(data):
 
     try:
         features = pd.DataFrame([data.model_dump()]).astype(str)
-        probabilities = model.predict_proba(features)[0]
+        swapped = features.assign(Team1=features["Team2"], Team2=features["Team1"])
+        probabilities = (model.predict_proba(features)[0] + model.predict_proba(swapped)[0]) / 2
         scores = dict(zip(model.named_steps["classifier"].classes_, probabilities))
     except Exception as error:
         logger.exception("Prediction failed")
