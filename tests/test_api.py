@@ -36,6 +36,13 @@ def test_matches_can_return_every_record():
     assert body["total_matches_returned"] == body["total_matches"]
 
 
+def test_player_rankings_include_recent_seasons():
+    batter = client.get("/top-run-scorers?limit=1").json()["top_run_scorers"][0]
+    bowler = client.get("/top-wicket-takers?limit=1").json()["top_wicket_takers"][0]
+    assert batter["Runs_Clean"] == 4380
+    assert bowler["Wkts_Clean"] == 140
+
+
 def test_limit_is_validated():
     assert client.get("/top-run-scorers?limit=0").status_code == 422
 

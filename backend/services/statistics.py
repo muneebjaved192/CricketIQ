@@ -43,7 +43,7 @@ def _top_players(filename, rank_column, columns, limit):
 
 def top_run_scorers(limit):
     return _top_players(
-        "cleaned_batting_runs.csv",
+        "player_batting.csv",
         "Runs_Clean",
         ["Player", "Runs_Clean", "Mat_Clean", "Ave", "SR_Clean"],
         limit
@@ -52,7 +52,7 @@ def top_run_scorers(limit):
 
 def top_wicket_takers(limit):
     return _top_players(
-        "cleaned_bowling.csv",
+        "player_bowling.csv",
         "Wkts_Clean",
         ["Player", "Wkts_Clean", "Mat_Clean", "Econ_Clean", "Ave_Clean"],
         limit

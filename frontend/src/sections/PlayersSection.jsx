@@ -9,7 +9,7 @@ export default function PlayersSection({ batting, bowling }) {
       <SectionHeading
         tag="Player statistics"
         title="Top Performers"
-        aside={<span className="record-label">Records 2016–2024</span>}
+        aside={<span className="record-label">Records 2016–2026</span>}
       />
 
       <div className="two-columns">
