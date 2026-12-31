@@ -14,7 +14,7 @@ export async function fetchDashboard() {
     get("/team-stats"),
     get("/top-run-scorers"),
     get("/top-wicket-takers"),
-    get("/matches")
+    get("/matches?limit=1000")
   ]);
 
   return {

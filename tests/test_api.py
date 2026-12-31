@@ -31,6 +31,11 @@ def test_matches_reports_full_total():
     assert body["total_matches"] > 5
 
 
+def test_matches_can_return_every_record():
+    body = client.get("/matches?limit=1000").json()
+    assert body["total_matches_returned"] == body["total_matches"]
+
+
 def test_limit_is_validated():
     assert client.get("/top-run-scorers?limit=0").status_code == 422
 
