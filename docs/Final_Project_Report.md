@@ -80,35 +80,37 @@ These formats require appropriate handling before performing numerical calculati
 
 ### 2.3 Key EDA Findings
 
+The figures below are calculated from the match files and cover PSL 2016–2026. Super overs are not included.
+
 #### A. Top Run Scorers
 
 | Player | Total Runs |
 |---|---:|
-| Babar Azam | 3,504 |
-| Fakhar Zaman | 2,525 |
-| Mohammad Rizwan | 2,403 |
+| Babar Azam | 4,380 |
+| Fakhar Zaman | 3,365 |
+| Mohammad Rizwan | 2,974 |
 
-Babar Azam was the leading run scorer in the analyzed PSL dataset.
+Babar Azam is the leading run scorer in the PSL dataset.
 
 #### B. Top Wicket Takers
 
 | Player | Wickets |
 |---|---:|
-| Wahab Riaz | 113 |
-| Hasan Ali | 108 |
-| Shaheen Shah Afridi | 103 |
+| Hasan Ali | 140 |
+| Shaheen Shah Afridi | 138 |
+| Shadab Khan | 122 |
 
-Wahab Riaz recorded the highest number of wickets among the listed players.
+Hasan Ali has the most wickets.
 
 #### C. Most Sixes
 
 | Player | Sixes |
 |---|---:|
-| Fakhar Zaman | 104 |
-| Asif Ali | 90 |
-| Kamran Akmal | 89 |
+| Fakhar Zaman | 140 |
+| RR Rossouw | 106 |
+| Asif Ali | 98 |
 
-Fakhar Zaman had the highest number of sixes in the analyzed data.
+Fakhar Zaman has hit the most sixes.
 
 #### D. Best Bowling Figures
 
@@ -118,73 +120,68 @@ Fakhar Zaman had the highest number of sixes in the analyzed data.
 | Faheem Ashraf | 6/19 |
 | Umar Gul | 6/24 |
 
-RS Bopara recorded the best bowling figures among the listed performances.
+RS Bopara has the best bowling figures.
 
 #### E. Highest Team Totals
 
 | Team | Score |
 |---|---:|
+| Quetta Gladiators | 263/3 |
 | Multan Sultans | 262/3 |
-| Quetta Gladiators | 253/8 |
-| Islamabad United | 247/2 |
+| Peshawar Zalmi | 255/3 |
 
-Multan Sultans recorded the highest team total in the analyzed dataset.
+Quetta Gladiators recorded the highest team total.
 
 #### F. Lowest Team Totals
 
-The lowest team totals included:
+These are the lowest totals when a team was bowled out.
 
-- Lahore Qalandars: 59
-- Quetta Gladiators: 73
+| Team | Score |
+|---|---:|
+| Lahore Qalandars | 59 |
+| Quetta Gladiators | 73 |
+| Lahore Qalandars | 76 |
 
-Lahore Qalandars appeared multiple times among the lowest team totals.
+Lahore Qalandars appear twice among the lowest totals.
 
 #### G. PSL Team Wins Comparison
 
-The team wins comparison reported the following results:
-
 | Team | Wins |
 |---|---:|
-| Islamabad United | 55 |
-| Peshawar Zalmi | 55 |
-| Multan Sultans | 45 |
-| Quetta Gladiators | 44 |
-| Karachi Kings | 36 |
+| Peshawar Zalmi | 69 |
+| Islamabad United | 68 |
+| Quetta Gladiators | 55 |
+| Lahore Qalandars | 54 |
+| Multan Sultans | 52 |
+| Karachi Kings | 48 |
+| Hyderabad Kingsmen | 7 |
+| Rawalpindiz | 1 |
 
-Islamabad United and Peshawar Zalmi were reported with equal wins in this comparison.
+Peshawar Zalmi has the most wins. Super over wins are included.
 
 #### H. Highest Batting Averages
 
+Players with at least 10 innings.
+
 | Player | Batting Average |
 |---|---:|
-| AB de Villiers | 54.50 |
-| Usman Khan | 53.35 |
-| Harry Brook | 52.80 |
+| BKG Mendis | 49.50 |
+| Babar Azam | 47.10 |
+| RR Hendricks | 46.91 |
 
-AB de Villiers had the highest batting average among the listed players.
+BKG Mendis has the highest batting average.
 
 #### I. Best Bowling Economy
 
+Players who have bowled at least 50 overs.
+
 | Player | Economy Rate |
 |---|---:|
-| Rashid Khan | 6.13 |
-| Sunil Narine | 6.22 |
-| Mohammad Hafeez | 6.87 |
+| Rashid Khan | 6.14 |
+| SP Narine | 6.23 |
+| Mohammad Hafeez | 6.88 |
 
-Rashid Khan recorded the lowest economy rate among the listed players. Minimum-overs eligibility for this comparison has not been confirmed.
-
-#### J. Cumulative Wins Timeline
-
-The cumulative wins timeline reported:
-
-| Team | Wins |
-|---|---:|
-| Peshawar Zalmi | 56 |
-| Islamabad United | 56 |
-| Multan Sultans | 45 |
-| Lahore Qalandars | 41 |
-
-**Data verification note:** The team wins comparison reports 55 wins for Islamabad United and Peshawar Zalmi, while the cumulative wins timeline reports 56 for each. This discrepancy should be checked against the underlying match data before publishing final verified team-win totals.
+Rashid Khan has the lowest economy rate.
 
 ### 2.4 Overall EDA Insights
 
@@ -192,7 +189,7 @@ The exploratory data analysis provided useful insights into player performance, 
 
 The analysis identified leading run scorers, wicket takers, six hitters, highest team totals, lowest team totals, batting averages, and bowling economy rates.
 
-It also highlighted data consistency issues and a team-win discrepancy that should be verified before final reporting.
+It also highlighted data consistency issues that need care during analysis.
 
 ---
 
@@ -200,22 +197,22 @@ It also highlighted data consistency issues and a team-win discrepancy that shou
 
 ### 3.1 Model Overview
 
-CricketIQ uses a Random Forest Classifier to predict the winner of PSL matches.
+CricketIQ uses a Random Forest Classifier (300 trees, minimum 3 samples per leaf) to predict the winner of PSL matches.
 
-The model uses historical match information and pre-match features to estimate which team is more likely to win.
+Each match is used in both team orders during training, and both orders are averaged during prediction. The result therefore does not depend on which team is entered first.
 
 ### 3.2 Dataset Description
 
-The machine learning dataset contains 357 PSL matches.
-
-Out of these, 350 matches had a known winner and were considered for model development.
+The machine learning dataset is built from 357 PSL matches, of which 354 have a known winner.
 
 | Dataset Information | Count |
 |---|---:|
 | Total PSL Matches | 357 |
-| Matches with Known Winner | 350 |
-| Training Matches | 280 |
-| Testing Matches | 70 |
+| Matches with Known Winner | 354 |
+| Training Matches (oldest 80%) | 283 |
+| Testing Matches (newest 20%) | 71 |
+
+The model is evaluated on the 71 test matches. The model saved for the application is then trained on all 354 matches.
 
 ### 3.3 Input Features and Target Variable
 
@@ -234,38 +231,33 @@ The target variable represents the team that won the match.
 
 ### 3.4 Model Evaluation Results
 
-The Random Forest Classifier achieved the following results:
-
 | Evaluation Metric | Result |
 |---|---:|
-| Overall Accuracy | 54.29% |
-| Known-Team Accuracy | 61.29% |
-| Weighted Precision | 56% |
-| Weighted Recall | 54% |
-| Weighted F1-score | 52% |
-
-The model achieved 54.29% accuracy on the complete testing dataset. Its accuracy was higher on matches involving teams that were already represented in the training data.
+| Overall Accuracy | 53.52% |
+| Known-Team Accuracy | 58.73% |
+| Weighted Precision | 60.63% |
+| Weighted Recall | 53.52% |
+| Weighted F1-score | 52.43% |
+| Baseline: always pick the toss winner | 54.93% |
 
 ### 3.5 Important Observations
 
-1. The model achieved 54.29% accuracy across the complete testing dataset.
-2. For matches involving previously observed teams, accuracy increased to 61.29%.
-3. Hyderabad Kingsmen and Rawalpindiz were not represented in the training data.
-4. The model did not correctly predict any of the 8 matches involving these unseen teams.
-5. The relatively small dataset of 350 matches with known winners limits the model's learning ability.
+1. The model achieved 53.52% accuracy on the test matches.
+2. This is not better than the simple baseline of picking the toss winner (54.93%).
+3. Hyderabad Kingsmen and Rawalpindiz do not appear in the training matches.
+4. The model missed 7 of the 8 test matches won by these unseen teams.
+5. Known-team accuracy was 58.73% across 63 matches.
 
 ### 3.6 Limitations
 
-- **Limited Historical Data:** The available dataset contains a relatively small number of matches.
-- **Unseen Teams:** Newly introduced teams were not represented in the training data.
-- **Seasonal Variations:** Model performance may change across different PSL seasons.
-- **Limited Features:** Predictions rely on a limited set of pre-match information.
+- **Weak predictive signal:** Teams, venue, toss and season say little about who wins a T20 match.
+- **Limited Historical Data:** 354 matches is a small dataset.
+- **Unseen Teams:** Newly introduced teams have very little history.
+- **No player information:** Squads and player form are not used.
 
 ### 3.7 Conclusion
 
-The initial Random Forest Classifier demonstrates moderate predictive performance. It performs better on matches involving previously observed teams than on matches involving unseen teams.
-
-Further feature engineering, additional historical data, and more extensive evaluation are required to improve prediction reliability.
+The model demonstrates a complete machine learning workflow, but its accuracy is close to chance. Its scores should not be treated as reliable winning probabilities.
 
 ---
 
@@ -278,68 +270,41 @@ Two Random Forest experiments were conducted to evaluate whether adding historic
 - **Experiment 1:** Basic Random Forest using 6 input features.
 - **Experiment 2:** Random Forest using 12 input features, including 6 additional historical team performance features.
 
-Both experiments used the same training and testing split of 280 training matches and 70 testing matches.
+Both experiments used the same split of 283 training matches and 71 testing matches.
 
 ### 4.2 Performance Comparison
 
 | Evaluation Metric | Experiment 1: Basic RF | Experiment 2: Historical Features |
 |---|---:|---:|
 | Input Features | 6 | 12 |
-| Training Matches | 280 | 280 |
-| Testing Matches | 70 | 70 |
-| Overall Accuracy | 54.29% | 50.00% |
-| Known-Team Accuracy | 61.29% | 56.45% |
-| Weighted F1-score | 52% | 46% |
+| Training Matches | 283 | 283 |
+| Testing Matches | 71 | 71 |
+| Overall Accuracy | 52.11% | 52.11% |
+| Known-Team Accuracy | 58.73% | 58.73% |
+| Weighted F1-score | 49% | 49% |
 
 ### 4.3 Comparison and Observations
 
-Adding six historical team performance features did not improve the model's predictive performance.
-
-Instead:
-
-- Overall accuracy decreased from 54.29% to 50.00%.
-- Known-team accuracy decreased from 61.29% to 56.45%.
-- Weighted F1-score decreased from 52% to 46%.
-
-Possible reasons include:
-
-- The relatively small historical dataset.
-- Limited historical performance information.
-- Unseen teams in the testing period.
-- Additional features that may not have provided useful predictive information.
-
-Therefore, the basic Random Forest model performed better than the historical-feature version in this experiment.
+Adding six historical team performance features did not change accuracy. The simpler model with 6 features was therefore kept.
 
 ### 4.4 Feature Importance Analysis
 
-Permutation Importance was used to examine the contribution of different input features in the basic Random Forest V1 model.
-
-The analysis was performed on 62 known-team test matches.
+Permutation Importance was used to examine the contribution of each input feature in Experiment 1, using the 63 known-team test matches.
 
 | Feature | Permutation Importance |
 |---|---:|
-| Toss_Winner | 0.2790 |
-| Team1 | 0.1379 |
-| Team2 | 0.1194 |
-| Venue | 0.0234 |
-| Season | 0.0194 |
-| Toss_Decision | 0.0153 |
+| Toss_Winner | 0.2079 |
+| Team1 | 0.1222 |
+| Team2 | 0.0992 |
+| Toss_Decision | 0.0143 |
+| Season | 0.0024 |
+| Venue | -0.0087 |
 
-The results indicate that `Toss_Winner` was the most influential feature, followed by `Team1` and `Team2`.
-
-Venue, Season, and Toss_Decision had comparatively lower importance values.
-
-These findings suggest that toss winner and team identity were more useful to the model than the other selected features. However, feature importance does not establish a causal relationship.
-
-The analysis was based on only 62 known-team test matches, so the results should be interpreted cautiously.
+Toss winner and team identity mattered more to the model than the other features. This does not establish a causal relationship, and the sample is small.
 
 ### 4.5 Final Model Selection
 
-Based on the experimental results, the basic Random Forest model (Experiment 1) was selected as the preferred baseline.
-
-It achieved better overall accuracy, known-team accuracy, and weighted F1-score than the historical-feature version.
-
-Further validation using more historical data and additional testing is required before considering the model reliable for practical match predictions.
+The saved model is Experiment 1 with two changes: both team orders are used, and each leaf needs at least 3 matches. This setting was chosen by time-ordered cross-validation on the training matches only, so the test matches did not influence the choice.
 
 ---
 
@@ -349,11 +314,11 @@ CricketIQ combines PSL data analysis, interactive visualization, machine learnin
 
 The exploratory data analysis identified important player and team performance records. The machine learning component demonstrated how historical pre-match information can be used to predict match winners.
 
-Two Random Forest experiments were compared. The basic model performed better than the version with additional historical features on the same test set.
+Two Random Forest experiments were compared. Additional historical features did not improve accuracy, so the basic feature set was kept.
 
 The project also provides a chatbot that uses cricket-related information to answer user questions.
 
-Overall, CricketIQ demonstrates the practical use of data science techniques in sports analytics. However, the model's moderate accuracy, limited dataset size, unseen teams, and data verification issues highlight areas for future improvement.
+Overall, CricketIQ demonstrates the practical use of data science techniques in sports analytics. However, the model's low accuracy, limited dataset size, unseen teams, and data verification issues highlight areas for future improvement.
 
 ---
 
@@ -363,14 +328,13 @@ The following improvements can be considered in future versions:
 
 1. Add more historical PSL match data.
 2. Improve data cleaning and validation.
-3. Investigate the team-win discrepancy in the EDA results.
-4. Explore additional pre-match features.
-5. Evaluate more machine learning algorithms.
-6. Improve model performance for newly introduced teams.
-7. Perform more extensive model validation.
-8. Improve chatbot responses and information retrieval.
-9. Add more interactive dashboard features.
-10. Deploy the complete application for public access.
+3. Explore additional pre-match features.
+4. Evaluate more machine learning algorithms.
+5. Improve model performance for newly introduced teams.
+6. Perform more extensive model validation.
+7. Improve chatbot responses and information retrieval.
+8. Add more interactive dashboard features.
+9. Deploy the complete application for public access.
 
 ---
 

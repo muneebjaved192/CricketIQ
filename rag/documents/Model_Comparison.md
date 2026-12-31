@@ -1,39 +1,44 @@
 # CricketIQ — Random Forest Model Comparison
 
-## Experiment 1: Basic Random Forest
-- Input features: 6
-- Training matches: 280
-- Testing matches: 70
-- Overall accuracy: 54.29%
-- Known-team accuracy: 61.29%
-- Weighted F1-score: 52%
+## Experimental Setup
 
-## Experiment 2: Random Forest with Historical Features
-- Input features: 12
-- Training matches: 280
-- Testing matches: 70
-- Overall accuracy: 50.00%
-- Known-team accuracy: 56.45%
-- Weighted F1-score: 46%
+Two Random Forest experiments were conducted to evaluate whether adding historical team performance features could improve PSL match predictions.
 
-## Comparison
-Adding six historical team performance features reduced overall accuracy from 54.29% to 50.00%.
+- **Experiment 1:** Basic Random Forest using 6 input features.
+- **Experiment 2:** Random Forest using 12 input features, including 6 additional historical team performance features.
 
-## Findings
-Historical features did not improve the model's predictive performance in this experiment. Possible reasons include the small dataset, limited historical information, and unseen teams in the testing period.
+Both experiments used the same split of 283 training matches and 71 testing matches.
 
-## Conclusion
-The basic Random Forest model performed better than the historical-feature version on the same chronological test set. The basic model is therefore the current preferred baseline, subject to further validation.
+## Performance Comparison
 
+| Evaluation Metric | Experiment 1: Basic RF | Experiment 2: Historical Features |
+|---|---:|---:|
+| Input Features | 6 | 12 |
+| Training Matches | 283 | 283 |
+| Testing Matches | 71 | 71 |
+| Overall Accuracy | 52.11% | 52.11% |
+| Known-Team Accuracy | 58.73% | 58.73% |
+| Weighted F1-score | 49% | 49% |
 
-# Feature Importance Analysis
+## Comparison and Observations
 
-Feature importance analysis was performed using Permutation Importance on the known-team test matches (62 matches).
+Adding six historical team performance features did not change accuracy. The simpler model with 6 features was therefore kept.
 
-The results showed that **Toss_Winner (0.2790)** was the most influential feature in the Random Forest V1 model. Team1 (0.1379) and Team2 (0.1194) were the second and third most important features.
+## Feature Importance Analysis
 
-Venue (0.0234), Season (0.0194), and Toss_Decision (0.0153) had comparatively lower importance.
+Permutation Importance was used to examine the contribution of each input feature in Experiment 1, using the 63 known-team test matches.
 
-This analysis suggests that toss winner and team identity were more useful to the model than the other selected features. However, these findings are specific to this dataset and test sample and do not establish a causal relationship.
+| Feature | Permutation Importance |
+|---|---:|
+| Toss_Winner | 0.2079 |
+| Team1 | 0.1222 |
+| Team2 | 0.0992 |
+| Toss_Decision | 0.0143 |
+| Season | 0.0024 |
+| Venue | -0.0087 |
 
-The analysis was conducted on only 62 known-team test matches, so the results should be interpreted cautiously.
+Toss winner and team identity mattered more to the model than the other features. This does not establish a causal relationship, and the sample is small.
+
+## Final Model Selection
+
+The saved model is Experiment 1 with two changes: both team orders are used, and each leaf needs at least 3 matches. This setting was chosen by time-ordered cross-validation on the training matches only, so the test matches did not influence the choice.

@@ -1,98 +1,72 @@
-1. Top 10 Run Scorers
-Babar Azam is the leading run scorer with 3,504 runs.
+1. Top 10 Run Scorers (2016–2026)
+Babar Azam is the leading run scorer with 4,380 runs.
 
-Fakhar Zaman is second with 2,525 runs.
+- Babar Azam: 4,380 runs
+- Fakhar Zaman: 3,365 runs
+- Mohammad Rizwan: 2,974 runs
+- RR Rossouw: 2,604 runs
+- Shoaib Malik: 2,342 runs
+- Kamran Akmal: 1,942 runs
+- Shan Masood: 1,870 runs
+- Mohammad Hafeez: 1,672 runs
+- C Munro: 1,633 runs
+- Shadab Khan: 1,586 runs
 
-Mohammad Rizwan is third with 2,403 runs.
+2. Top 10 Wicket Takers (2016–2026)
+Hasan Ali is the leading wicket taker with 140 wickets.
 
-Babar Azam has a clear lead over the other players.
+- Hasan Ali: 140 wickets
+- Shaheen Shah Afridi: 138 wickets
+- Shadab Khan: 122 wickets
+- Wahab Riaz: 111 wickets
+- Faheem Ashraf: 104 wickets
+- Mohammad Amir: 97 wickets
+- Haris Rauf: 95 wickets
+- Imad Wasim: 89 wickets
+- Mohammad Nawaz: 80 wickets
+- Abbas Afridi: 68 wickets
 
-2. Top 10 Wicket Takers
-Wahab Riaz leads with 113 wickets.
+3. Top Six Hitters (2016–2026)
+- Fakhar Zaman: 140 sixes
+- RR Rossouw: 106 sixes
+- Asif Ali: 98 sixes
 
-Hasan Ali is second with 108 wickets.
+4. Best Bowling Figures (2016–2026)
+- RS Bopara: 6/16
+- Faheem Ashraf: 6/19
+- Umar Gul: 6/24
 
-Shaheen Shah Afridi is third with 103 wickets.
+5. Highest Team Totals (2016–2026)
+- Quetta Gladiators: 263/3
+- Multan Sultans: 262/3
+- Peshawar Zalmi: 255/3
 
-These figures show the strong wicket-taking records of these bowlers.
+6. Lowest All-Out Team Totals (2016–2026)
+- Lahore Qalandars: 59 runs
+- Quetta Gladiators: 73 runs
+- Lahore Qalandars: 76 runs
 
-3. Top 10 Six Hitters
-Fakhar Zaman leads with 104 sixes.
+7. PSL Team Wins Comparison (2016–2026)
+Peshawar Zalmi has the most wins with 69.
 
-Asif Ali has hit 90 sixes.
+- Peshawar Zalmi: 69 wins from 124 matches
+- Islamabad United: 68 wins from 123 matches
+- Quetta Gladiators: 55 wins from 114 matches
+- Lahore Qalandars: 54 wins from 117 matches
+- Multan Sultans: 52 wins from 99 matches
+- Karachi Kings: 48 wins from 114 matches
+- Hyderabad Kingsmen: 7 wins from 13 matches
+- Rawalpindiz: 1 win from 10 matches
 
-Kamran Akmal is third with 89 sixes.
+8. Highest Batting Averages, at least 10 innings (2016–2026)
+- BKG Mendis: 49.50
+- Babar Azam: 47.10
+- RR Hendricks: 46.91
 
-Fakhar Zaman is the leading six hitter in this dataset.
-
-4. Best Bowling Figures
-RS Bopara recorded the best bowling figures of 6 wickets for 16 runs.
-
-Faheem Ashraf recorded 6 wickets for 19 runs.
-
-Umar Gul recorded 6 wickets for 24 runs.
-
-These performances demonstrate the impact of individual bowling performances.
-
-5. Highest Team Totals
-Multan Sultans recorded the highest total of 262/3.
-
-Quetta Gladiators scored 253/8.
-
-Islamabad United scored 247/2.
-
-High team totals indicate strong batting performances.
-
-6. Lowest Team Totals
-Lahore Qalandars recorded the lowest total of 59 runs.
-
-Quetta Gladiators recorded 73 runs.
-
-Lahore Qalandars also appear multiple times among the lowest totals.
-
-This highlights some difficult batting performances.
-
-7. PSL Team Wins Comparison
-Islamabad United and Peshawar Zalmi lead with 55 wins each.
-
-Multan Sultans have 45 wins.
-
-Quetta Gladiators have 44 wins.
-
-Karachi Kings have 36 wins.
-
-8. Top 10 Batting Averages
-AB de Villiers has the highest batting average of 54.50.
-
-Usman Khan is second with 53.35.
-
-Harry Brook is third with 52.80.
-
-These players have strong batting averages in the available records.
-
-9. Top 10 Bowling Economy
-Rashid Khan has the lowest economy rate of 6.13.
-
-Sunil Narine is second with 6.22.
-
-Mohammad Hafeez is third with 6.87.
-
-A lower economy rate indicates fewer runs conceded per over.
-
-Note: These rankings are based on the available leaderboard dataset; minimum-overs eligibility is not confirmed.
-
-10. Cumulative Wins Timeline
-Peshawar Zalmi finished with 56 wins.
-
-Islamabad United also finished with 56 wins.
-
-Multan Sultans finished with 45 wins.
-
-Lahore Qalandars finished with 41 wins.
-
-The timeline shows how team wins accumulated across the recorded matches.
-
-
+9. Best Bowling Economy, at least 50 overs (2016–2026)
+- Rashid Khan: 6.14
+- SP Narine: 6.23
+- Mohammad Hafeez: 6.88
 
 ## Data Quality Analysis
 
